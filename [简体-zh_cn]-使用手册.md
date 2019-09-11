@@ -1,5 +1,3 @@
-﻿# Office Tool Plus 使用手册
-
 Office Tool Plus 是基于微软的 Office Deployment Tool 打造的一个用于部署、管理 Office 的一个小工具，如果您需要了解如何详细部署 Office，您也可以前往微软的 [Office Deployment Tool](https://docs.microsoft.com/zh-cn/deployoffice/configuration-options-for-the-office-2016-deployment-tool) 官网查看说明，微软官网对部署 Office 有详细的解释
 
 Office Tool Plus 需要 Net Framework 4.6.1 的支持，如 Windows 7 系统无法正常启动 Office Tool Plus，请尝试安装对应版本的 Net Framework，[点击此处下载](http://go.microsoft.com/fwlink/?linkid=780597) 在线安装包或者 [点击此处下载](http://go.microsoft.com/fwlink/?LinkId=780601) 离线安装包
