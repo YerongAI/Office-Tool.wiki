@@ -1,1 +1,1 @@
-Copyright © 2012 - 2019 [藍點網](https://www.landiannews.com/?utm_sources=ftlinks&utm_medium=otp-github-wiki) 版權所有 All Rights Reserved.
+Copyright © 2012 - 2019 [藍點網](https://www.landiannews.com/?utm_sources=ftlinks&utm_medium=otp-github-wiki)  版权所有（版權所有） All Rights Reserved.
