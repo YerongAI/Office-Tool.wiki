@@ -1,0 +1,72 @@
+# Welcome to use Office Tool Plus.
+
+Office Tool Plus is a powerful and useful tool to deploy Office.
+
+Supports custom deployment and activation of the following products:
+
+- Office 2016, 2019 & 365
+- Visio 2016, 2019 & Online Plan 2
+- Project 2016, 2019 & Online Desktop Client
+
+**Before you start deploying Office, you need to determine how to activate your Office.**
+
+If you have a vaild license, select the product you purchased and install it, such as Office 2019 Pro Plus Volume or Office 2019 Home Student.
+
+If you have not purchased any products, just select Microsoft 365 Apps for Enterprise, later we will guide you on how to activate Office.
+
+Visio and Project is the same.
+
+## Deploy Office
+
+### Add Products
+
+Now you should know how to select Office products, click add a product and select the product you want. If you want to add Visio or Project, just add product one more time.
+
+### Select Applications
+
+***Groove*** stands for **OneDrive for Business**. ***Lync*** stands for **Skype for Business**.
+
+I have only one suggestion: choose any application you can understand, if you're not sure, try searching for it in Google.
+
+### Add Language Packs
+
+That's very easy to understand. Do not check **Deploy proofing tools only** if you don't know about it.
+
+### Choose How to Deploy Office
+
+You can find **Deploy mode** in the right panel.
+
+`For a new installation, install after download is suggested.` Otherwise, install while downloading is suggested.
+
+### Choose Architecture
+
+For better compatibility, 32-bit of Office is suggedted.
+
+For more information, visit [Choose between the 64-bit or 32-bit version of Office.](https://support.microsoft.com/en-us/office/choose-between-the-64-bit-or-32-bit-version-of-office-2dee7807-8f95-4d0c-b5fe-6c6f49b8d261?ui=en-us&rs=en-us&ad=us)
+
+### Choose Channel
+
+**Current Channel** is the best choice for Microsoft 365 / Office 2016 / Office 2019 (Retail), if you want to install Office 2019 Volume, you must select Office 2019 Perpetual Enterprise channel.
+
+For more information, visit [Overview of update channels for Microsoft 365 Apps](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
+
+`That's all, now you can deploy Office.`
+
+## Activate Office
+
+If you have a vaild license, open Office application and login your Microsoft account to activate Office.
+
+Want to use Office for FREE? Please follow this steps:
+1. Install **Office 2016 Mondo Volume** licenses (MondoVolume).
+2. Set KMS host to **kms8.MSGuides.com** and save.
+3. Click **Activate** button.
+
+You don't need to care about which products installed, just do it.
+
+Why we choose Office 2016 Mondo Volume? It's the best license besides Office 365.
+
+## The End
+
+Now everything is done. Enjoy your Office now!
+
+If you have any questions, you can open a new issue and ask for answer.
