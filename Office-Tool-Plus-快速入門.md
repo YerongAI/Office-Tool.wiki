@@ -73,7 +73,7 @@ Office Tool Plus 是一款多功能集於一身的 Office 部署工具。
 
 現在，所有的事情都做完了！好好享受您的 Microsoft Office 即可！
 
-> 若有任何疑問，歡迎提交 issus 或來信尋求幫助。
+若有任何疑問，歡迎提交 issus 或來信尋求幫助。
 
 -----
 
