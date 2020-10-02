@@ -14,7 +14,7 @@ Office Tool Plus 是一款多功能集於一身的 Office 部署工具。
 
 如果您已購買 Microsoft Office，安裝您所購買的 Office 產品。*例如 Office 2019 專業增強版（大量授權） 或 Office 2019 家用版。*
 
-而如果您尚未購買 Microsoft Office，但又想要用？不必擔心，安裝 Microsoft 365 Apps for Enterprise，後面會有教學說明。
+而如果您尚未購買 Microsoft Office，但又想要用？不必擔心，安裝 Microsoft 365 Apps for Enterprise，後面會有[教學說明](#啟用-microsoft-office)。
 
 （Visio 和 Project 同理）
 
