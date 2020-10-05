@@ -1,4 +1,4 @@
-# Office Tool Plus Wiki!
+# Office Tool Plus Wiki
 
 | Language | Quick Start |
 | :-- | :-- |
