@@ -4,7 +4,8 @@ Office Tool Plus is a powerful and useful tool to deploy Office.
 
 Supports custom deployment and activation of the following products:
 
-- Office 2016, 2019 & 365
+- Microsoft 365
+- Office 2016, 2019
 - Visio 2016, 2019 & Online Plan 2
 - Project 2016, 2019 & Online Desktop Client
 
