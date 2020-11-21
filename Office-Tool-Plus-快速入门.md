@@ -4,7 +4,8 @@ Office Tool Plus 是一个强大且实用的 Office 部署工具.
 
 支持部署以下产品:
 
-- Office 2016, 2019 & 365
+- Microsoft 365
+- Office 2016, 2019
 - Visio 2016, 2019 & Online Plan 2
 - Project 2016, 2019 & Online Desktop Client
 
