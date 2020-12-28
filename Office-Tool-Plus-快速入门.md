@@ -5,9 +5,9 @@ Office Tool Plus 是一个强大且实用的 Office 部署工具.
 支持部署以下产品:
 
 - Microsoft 365
-- Office 2016, 2019
-- Visio 2016, 2019 & Online Plan 2
-- Project 2016, 2019 & Online Desktop Client
+- Office 2016, 2019, 2021
+- Visio 2016, 2019, 2021 & Online Plan 2
+- Project 2016, 2019, 2021 & Online Desktop Client
 
 **在开始部署之前，你需要决定如何激活 Office**
 
@@ -27,7 +27,7 @@ Visio 和 Project 同理。
 
 ***Groove*** 代表 **OneDrive for Business**. ***Lync*** 代表 **Skype for Business**.
 
-我只有一个建议: 只选择你看得懂的应用程序，如果不确定，自己去百度。
+我只有一个建议: 只选择你看得懂的应用程序，如果不确定，你可以自己去百度了解。
 
 ### 添加语言包
 
@@ -47,7 +47,7 @@ Visio 和 Project 同理。
 
 ### 选择通道
 
-**当前通道** 是 Microsoft 365 / Office 2016 / Office 2019 (Retail) 最好的通道，如果你需要安装 Office 2019 批量版，那你必须选择 Office 2019 企业长期版通道.
+**当前通道** 是 Microsoft 365 / Office 2016 / Office 2019 (Retail) 最佳的通道，如果你需要安装 Office 2019 批量版，那你必须选择 Office 2019 企业长期版通道.
 
 若要获取更多信息，请访问 [Microsoft 365 应用版的更新通道概述](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
 
@@ -58,7 +58,7 @@ Visio 和 Project 同理。
 如果你已经购买了 Office，打开一个 Office 应用程序并登录微软账号即可。
 
 想要白嫖 Office？那就照着下面的步骤去做：
-1. 安装 **Office 2016 Mondo Volume** 许可证 (MondoVolume).
+1. 安装 **Office 2016 Mondo Volume** 许可证 (必须是 Volume 版本的许可证).
 2. 设置 KMS 主机为 **kms.loli.beer** 并保存.
 3. 点击**激活**按钮.
 
@@ -70,4 +70,4 @@ Visio 和 Project 同理。
 
 现在，所有的事情都做完了，好好享受你的 Office 即可。
 
-如果你有任何疑问，你可以提交一个 issue 并寻求帮助。
+如果你有任何疑问，你可以提交一个 issue 以寻求帮助。
