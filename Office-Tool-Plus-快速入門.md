@@ -5,9 +5,9 @@ Office Tool Plus 是一款多功能集於一身的 Office 部署工具。
 支援以下 Microsoft Office 產品的自訂部署和啟用：
 
  - Microsoft 365
- - Office 2016, 2019
- - Visio 2016, 2019 & Online Plan 2
- - Project 2016, 2019 & Online Desktop Client
+ - Office 2016, 2019, 2021
+ - Visio 2016, 2019, 2021 & Online Plan 2
+ - Project 2016, 2019, 2021 & Online Desktop Client
 
 ---
 
@@ -62,7 +62,7 @@ Office Tool Plus 是一款多功能集於一身的 Office 部署工具。
 想要免費安裝 Office？那就照著以下的步驟去做：
 
 1. 打開啟用功能頁
-2. 安裝 **Office 2016 Mondo Volume** 授權 (MondoVolume)
+2. 安裝 **Office 2016 Mondo Volume** 授權 (必須是 Volume 授權)
 3. 設定 KMS 伺服器為 **kms.loli.beer** 並套用
 4. 點選 **啟用** 按鈕
 
