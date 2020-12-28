@@ -43,13 +43,13 @@ You can find **Deploy mode** in the right panel.
 
 For better compatibility, 32-bit of Office is suggedted.
 
-For more information, visit [Choose between the 64-bit or 32-bit version of Office.](https://support.microsoft.com/en-us/office/choose-between-the-64-bit-or-32-bit-version-of-office-2dee7807-8f95-4d0c-b5fe-6c6f49b8d261?ui=en-us&rs=en-us&ad=us)
+> For more information, visit [Choose between the 64-bit or 32-bit version of Office.](https://support.microsoft.com/en-us/office/choose-between-the-64-bit-or-32-bit-version-of-office-2dee7807-8f95-4d0c-b5fe-6c6f49b8d261?ui=en-us&rs=en-us&ad=us)
 
 ### Choose Channel
 
 **Current Channel** is the best choice for Microsoft 365 / Office 2016 / Office 2019 (Retail), if you want to install Office 2019 Volume, you must select Office 2019 Perpetual Enterprise channel.
 
-For more information, visit [Overview of update channels for Microsoft 365 Apps](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
+> For more information, visit [Overview of update channels for Microsoft 365 Apps](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
 
 `That's all, now you can deploy Office.`
 
@@ -64,7 +64,7 @@ Want to use Office for FREE? Please follow this steps:
 
 You don't need to care about which products installed, just do it.
 
-Why we choose Office 2016 Mondo Volume? It's the best license besides Office 365.
+> Why we choose Office 2016 Mondo Volume? It's the best license besides Office 365.
 
 ## The End
 
