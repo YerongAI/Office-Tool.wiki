@@ -43,13 +43,13 @@ Visio 和 Project 同理。
 
 为了更好的兼容性，32 位 Office 是推荐的。
 
-若要获取更多信息，请访问 [选择 64 位或 32 位版本的 Office](https://support.microsoft.com/zh-cn/office/%E9%80%89%E6%8B%A9-64-%E4%BD%8D%E6%88%96-32-%E4%BD%8D%E7%89%88%E6%9C%AC%E7%9A%84-office-2dee7807-8f95-4d0c-b5fe-6c6f49b8d261)
+> 若要获取更多信息，请访问 [选择 64 位或 32 位版本的 Office](https://support.microsoft.com/zh-cn/office/%E9%80%89%E6%8B%A9-64-%E4%BD%8D%E6%88%96-32-%E4%BD%8D%E7%89%88%E6%9C%AC%E7%9A%84-office-2dee7807-8f95-4d0c-b5fe-6c6f49b8d261)
 
 ### 选择通道
 
 **当前通道** 是 Microsoft 365 / Office 2016 / Office 2019 (Retail) 最佳的通道，如果你需要安装 Office 2019 批量版，那你必须选择 Office 2019 企业长期版通道.
 
-若要获取更多信息，请访问 [Microsoft 365 应用版的更新通道概述](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
+> 若要获取更多信息，请访问 [Microsoft 365 应用版的更新通道概述](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
 
 `好了，设置完毕后，现在你就可以开始安装 Office 了`
 
@@ -64,7 +64,7 @@ Visio 和 Project 同理。
 
 你不需要关心前面你装了什么产品，照着我说的方式去激活即可。
 
-为什么我们要选择 Office 2016 Mondo Volume? 因为这是除了 Microsoft 365 之外最好的产品。
+> 为什么我们要选择 Office 2016 Mondo Volume? 因为这是除了 Microsoft 365 之外最好的产品。
 
 ## 结语
 
