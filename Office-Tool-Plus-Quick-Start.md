@@ -5,9 +5,9 @@ Office Tool Plus is a powerful and useful tool to deploy Office.
 Supports custom deployment and activation of the following products:
 
 - Microsoft 365
-- Office 2016, 2019
-- Visio 2016, 2019 & Online Plan 2
-- Project 2016, 2019 & Online Desktop Client
+- Office 2016, 2019, 2021
+- Visio 2016, 2019, 2021 & Online Plan 2
+- Project 2016, 2019, 2021 & Online Desktop Client
 
 **Before you start deploying Office, you need to determine how to activate your Office.**
 
@@ -27,7 +27,7 @@ Now you should know how to select Office products, click add a product and selec
 
 ***Groove*** stands for **OneDrive for Business**. ***Lync*** stands for **Skype for Business**.
 
-I have only one suggestion: choose any application you can understand, if you're not sure, try searching for it in Google.
+I have only one suggestion: choose any application you can understand, if you're not sure, try searching for it on Google.
 
 ### Add Language Packs
 
@@ -58,7 +58,7 @@ For more information, visit [Overview of update channels for Microsoft 365 Apps]
 If you have a vaild license, open Office application and login your Microsoft account to activate Office.
 
 Want to use Office for FREE? Please follow this steps:
-1. Install **Office 2016 Mondo Volume** licenses (MondoVolume).
+1. Install **Office 2016 Mondo Volume** licenses (Must be volume edition).
 2. Set KMS host to **kms8.MSGuides.com** and save.
 3. Click **Activate** button.
 
