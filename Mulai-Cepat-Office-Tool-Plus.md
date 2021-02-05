@@ -11,7 +11,7 @@ Mendukung ubahsuai pemasangan dan aktivasi dari produk berikut:
 
 **Sebelum anda mulai pemasangan Office, anda perlu menentukan cara mengaktifkan Office anda.**
 
-Apabila anda memiliki lisensi yang valid, pilih produk yang anda beli dan pasanglah itu seperti Office 2019 Pro Plus Volume atau Office 2019 Home Student.
+Apabila anda memiliki lisensi yang sah, pilih produk yang anda beli dan pasanglah itu seperti Office 2019 Pro Plus Volume atau Office 2019 Home Student.
 
 Apabila anda tidak memiliki produk apapun, tinggal pilih Microsoft 365 Apps for Enterprise, nantinya kita akan memandu anda cara mengaktifkan Office.
 
