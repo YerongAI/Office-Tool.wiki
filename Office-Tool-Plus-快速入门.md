@@ -57,12 +57,49 @@ Visio 和 Project 同理。
 
 如果你已经购买了 Office，打开一个 Office 应用程序并登录微软账号即可。
 
-想要白嫖 Office？那就照着下面的步骤去做：
-1. 安装 **Office 2016 Mondo Volume** 许可证 (必须是 Volume 版本的许可证).
-2. 设置 KMS 主机为 **kms.loli.beer** 并保存.
-3. 点击**激活**按钮.
+想要白嫖 Office？从以下三个步骤中选择一个进行操作：
 
-你不需要关心前面你装了什么产品，照着我说的方式去激活即可。
+### 自动激活
+
+在 Office Tool Plus 中，按下 <kbd>Ctrl + P</kbd> 以打开命令面板，然后输入以下命令，回车以执行操作：
+
+激活 Office, Visio 和 Project:
+
+``` txt
+/osppilbyid MondoVolume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+激活 Office 2019
+
+``` txt
+/osppilbyid ProPlus2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+激活 Visio 2019
+
+``` txt
+/osppilbyid VisioPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+激活 Project 2019
+
+``` txt
+/osppilbyid ProjectPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+### 手动激活 Office
+
+1. 安装 **Office Mondo 2016 Volume** 许可证，你可以不选这个，但必须是 Volume 许可证。
+2. 设置 KMS 主机为：kms.loli.beer，并保存设置。
+3. 点击激活按钮，等待激活完成。
+
+### 激活应用商店版本的 Office
+
+1. 从[我们的网站](https://download.coolhub.top/Extensions/License_Packs/)下载许可证包
+2. 从 Office Tool Plus 中安装你下载的许可证，在 *激活 -> 许可证管理 -> 安装许可证的子菜单 -> 安装其他许可证。*
+3. 安装产品密钥，在压缩包中已附带。
+4. 设置 KMS 主机为：kms.loli.beer，并保存设置。
+5. 点击激活按钮，等待激活完成。
 
 > 为什么我们要选择 Office 2016 Mondo Volume? 因为这是除了 Microsoft 365 之外最好的产品。
 
