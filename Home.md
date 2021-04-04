@@ -1,5 +1,3 @@
-# Office Tool Plus Wiki
-
 ## Languages
 
 - [Bahasa Indonesia (Indonesia)](https://github.com/YerongAI/Office-Tool/wiki#bahasa-indonesia-indonesia)
