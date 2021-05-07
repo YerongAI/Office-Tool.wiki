@@ -21,6 +21,8 @@
 
 输入这个链接并点击 √ 进行搜索：https://www.microsoft.com/en-us/p/word/cfq7ttc0k7c7
 
+![Link to input](https://www.coolhub.top/wp-content/uploads/2021/03/rg-adguard-store-link.png)
+
 搜索结果应该是一个比较长的列表，在这里我们首先要寻找的是 appxbundle 文件，而不是 BlockMap 文件。
 
 **从列表的最底部找到 Microsoft.Office.Desktop.**，它是最基础的包，是一定要下载并安装的。然后你才能够下载并安装其他应用程序。
