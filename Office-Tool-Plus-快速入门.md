@@ -13,7 +13,7 @@ Office Tool Plus 是一个强大且实用的 Office 部署工具.
 
 如果您已购买 Office，安装您所购买的 Office 产品，例如 Office 2019 Pro Plus Volume 或 Office 2019 Home Student.
 
-如果你没购买 Office，但是又想用？那就装 Microsoft 365 Apps for Enterprise，后面教你怎么激活。
+如果你没购买 Office？那你只能使用 KMS 进行激活，在这里，你需要安装 Office 2019 或 2021 批量版，注意通道要更改为对应的。
 
 Visio 和 Project 同理。
 
@@ -47,7 +47,7 @@ Visio 和 Project 同理。
 
 ### 选择通道
 
-**当前通道** 是 Microsoft 365 / Office 2016 / Office 2019 (Retail) 最佳的通道，如果你需要安装 Office 2019 批量版，那你必须选择 Office 2019 企业长期版通道.
+**当前通道** 是 Microsoft 365 / Office 2016 / Office 2019 (Retail) 的默认通道，如果你需要安装 Office 2019 批量版，那你必须选择 Office 2019 企业长期版通道.
 
 > 若要获取更多信息，请访问 [Microsoft 365 应用版的更新通道概述](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
 
@@ -62,12 +62,6 @@ Visio 和 Project 同理。
 ### 自动激活
 
 在 Office Tool Plus 中，按下 <kbd>Ctrl + P</kbd> 以打开命令面板，然后输入以下命令，回车以执行操作：
-
-激活 Office, Visio 和 Project:
-
-``` txt
-/osppilbyid MondoVolume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
-```
 
 激活 Office 2019
 
@@ -89,19 +83,9 @@ Visio 和 Project 同理。
 
 ### 手动激活 Office
 
-1. 安装 **Office Mondo 2016 Volume** 许可证，你可以不选这个，但必须是 Volume 许可证。
+1. 安装一个批量版（Volume）许可证，例如 Office 2019 批量版（Volume）。
 2. 设置 KMS 主机为：kms.loli.beer，并保存设置。
 3. 点击激活按钮，等待激活完成。
-
-### 激活应用商店版本的 Office
-
-1. 从[我们的网站](https://download.coolhub.top/Extensions/License_Packs/)下载许可证包
-2. 从 Office Tool Plus 中安装你下载的许可证，在 *激活 -> 许可证管理 -> 安装许可证的子菜单 -> 安装其他许可证。*
-3. 安装产品密钥，在压缩包中已附带。
-4. 设置 KMS 主机为：kms.loli.beer，并保存设置。
-5. 点击激活按钮，等待激活完成。
-
-> 为什么我们要选择 Office 2016 Mondo Volume? 因为这是除了 Microsoft 365 之外最好的产品。
 
 ## 结语
 
