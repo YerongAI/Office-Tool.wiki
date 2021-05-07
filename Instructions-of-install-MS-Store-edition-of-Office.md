@@ -24,5 +24,3 @@ If you click links and nothing happened, right click, and click save as…
 ## Activate
 
 If you have valid license, open Office application, login or input your keys, then Office will activate automatically.
-
-Otherwise, you can follow [the page](https://github.com/YerongAI/Office-Tool/wiki/Office-Tool-Plus-Quick-Start) and activate Office.
