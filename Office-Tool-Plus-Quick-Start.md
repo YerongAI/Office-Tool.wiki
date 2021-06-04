@@ -1,21 +1,16 @@
-# Welcome to use Office Tool Plus.
+# Quick installation of Office 2019/2021 Volume
 
-Office Tool Plus is a powerful and useful tool to deploy Office.
+Before start installation, do the following things:
 
-Supports custom deployment and activation of the following products:
-
-- Microsoft 365
-- Office 2016, 2019, 2021
-- Visio 2016, 2019, 2021 & Online Plan 2
-- Project 2016, 2019, 2021 & Online Desktop Client
+- Uninstall your all Office products.
+- Clear Office activation information (on activate page -> license management -> submenu -> clear activation).
+- Reset Office settings (on toolbox page -> Restore Office settings to defaults).
 
 **Before you start deploying Office, you need to determine how to activate your Office.**
 
-If you have a vaild license, select the product you purchased and install it, such as Office 2019 Pro Plus Volume or Office 2019 Home Student.
+If you have a valid license, select the product you purchased and install it, such as Microsoft 365 Family or Office 2019 Home Student.
 
-If you have not purchased any products, you need to install volume product and use Perpetual VL channel, such as Office 2019 Volume, later we will guide you on how to activate Office.
-
-Visio and Project is the same.
+If you have want to use KMS to activate your Office, you need to install volume product and use Perpetual Enterprise channel, such as Office 2021 Pro Plus - Volume, Visio and Project is the same. later we will guide you on how to activate Office.
 
 ## Deploy Office
 
@@ -33,12 +28,6 @@ I have only one suggestion: choose any application you can understand, if you're
 
 That's very easy to understand. Do not check **Deploy proofing tools only** if you don't know about it.
 
-### Choose How to Deploy Office
-
-You can find **Deploy mode** in the right panel.
-
-`For a new installation, install after download is suggested.` Otherwise, install while downloading is suggested.
-
 ### Choose Architecture
 
 For better compatibility, 32-bit of Office is suggested.
@@ -47,7 +36,7 @@ For better compatibility, 32-bit of Office is suggested.
 
 ### Choose Channel
 
-**Current Channel** is the best choice for Microsoft 365 / Office 2016 / Office 2019 (Retail), if you want to install Office 2019 Volume, you must select Office 2019 Perpetual Enterprise channel.
+**Current Channel** is the best choice for Microsoft 365 / Office 2016 / Office 2019/2021 (Retail), if you want to install Office 2019/2021 Volume, you must select Office 2019/2021 Perpetual Enterprise channel.
 
 > For more information, visit [Overview of update channels for Microsoft 365 Apps](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
 
@@ -59,9 +48,29 @@ If you have a valid license, open Office application and login your Microsoft ac
 
 Want to use Office for FREE? Please choose one to do:
 
-### Activate Office automatically
+<details>
+<summary>Activate Office automatically</summary>
 
-Press <kbd>Ctrl + P</kbd> to open command line, then input the following commands, press <kbd>Enter</kbd> to process.
+Open command box like that:
+
+![command](https://www.coolhub.top/wp-content/uploads/2021/05/command-box.png)
+
+Input the following commands, press <kbd>Enter</kbd> to process.
+
+Activate Office 2021:
+``` txt
+/osppilbyid ProPlus2021Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+Activate Visio 2021:
+``` txt
+/osppilbyid VisioPro2021Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+Activate Project 2021:
+``` txt
+/osppilbyid ProjectPro2021Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
 
 Activate Office 2019:
 ``` txt
@@ -78,13 +87,18 @@ Activate Project 2019:
 /osppilbyid ProjectPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
 ```
 
-### Activate Office manually
+</details>
 
-1. Install **Office 2019 Volume** licenses (you can choose other licenses, but it MUST be volume edition).
+<details>
+<summary>Activate Office manually</summary>
+
+1. Install **Office 2019/2021 Volume** licenses.
 2. Set KMS host to **kms8.MSGuides.com** and save.
 3. Click **Activate** button.
 
 > You must select a volume license to activate your Office.
+
+</details>
 
 ## The End
 
