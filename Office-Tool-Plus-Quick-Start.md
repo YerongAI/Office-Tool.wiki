@@ -10,7 +10,7 @@ Before start installation, do the following things:
 
 If you have a valid license, select the product you purchased and install it, such as Microsoft 365 Family or Office 2019 Home Student.
 
-If you have want to use KMS to activate your Office, you need to install volume product and use Perpetual Enterprise channel, such as Office 2021 Pro Plus - Volume, Visio and Project is the same. later we will guide you on how to activate Office.
+If you want to use KMS to activate your Office, you need to install volume products and use Perpetual Enterprise channel, such as Office 2021 Pro Plus - Volume, Visio and Project is the same. later we will guide you on how to activate Office.
 
 ## Deploy Office
 
