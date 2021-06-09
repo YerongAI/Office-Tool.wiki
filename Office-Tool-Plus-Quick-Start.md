@@ -1,9 +1,9 @@
-# Quick installation of Office 2019/2021 Volume
+# Quick installation of Office
 
 Before start installation, do the following things:
 
 - Uninstall your all Office products.
-- Clear Office activation information (on activate page -> license management -> submenu -> clear activation).
+- Clear Office activation information (on activate page -> license management -> sub-menu -> clear activation).
 - Reset Office settings (on toolbox page -> Restore Office settings to defaults).
 
 **Before you start deploying Office, you need to determine how to activate your Office.**
@@ -85,6 +85,11 @@ Activate Visio 2019:
 Activate Project 2019:
 ``` txt
 /osppilbyid ProjectPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+Activate code for Windows 7/8 only:
+``` txt
+/osppilbyid MondoVolume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
 ```
 
 </details>
