@@ -12,6 +12,8 @@
 
 - [Mulai Cepat Office Tool Plus](https://github.com/YerongAI/Office-Tool/wiki/Mulai-Cepat-Office-Tool-Plus)
 
+`Note: Need to update! please view English version first.`
+
 ### English (US)
 
 ---
@@ -25,6 +27,8 @@
 
 - [Быстрый старт](https://github.com/YerongAI/Office-Tool/wiki/Office-Tool-Plus-Быстрый-Старт)
 
+`Note: Need to update! please view English version first.`
+
 ### 简体中文 (中国)
 
 ---
@@ -37,3 +41,5 @@
 ---
 
 - [快速入門](https://github.com/YerongAI/Office-Tool/wiki/Office-Tool-Plus-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%96%80)
+
+`Note: Need to update! please view English version first.`
