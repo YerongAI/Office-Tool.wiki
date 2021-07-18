@@ -98,10 +98,11 @@ Activate code for Windows 7/8 only:
 <summary>Activate Office manually</summary>
 
 1. Install **Office 2019/2021 Volume** licenses.
-2. Set KMS host to **kms8.MSGuides.com** and save.
+2. Set KMS host to **kms.loli.beer** and save.
 3. Click **Activate** button.
 
 > You must select a volume license to activate your Office.
+> For more KMS hosts, you can visit [KMS List](https://www.coolhub.top/tech-articles/kms_list.html).
 
 </details>
 
