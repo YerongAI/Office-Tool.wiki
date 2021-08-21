@@ -10,7 +10,16 @@ Before start installation, do the following things:
 
 If you have a valid license, select the product you purchased and install it, such as Microsoft 365 Family or Office 2019 Home Student.
 
-If you want to use KMS to activate your Office, you need to install volume products and use Perpetual Enterprise channel, such as Office 2021 Pro Plus - Volume, Visio and Project is the same. later we will guide you on how to activate Office.
+> Why we need to choose 2016 Retail for 365? Because Visio Online Plan 2 is *VisioProRetail*, Project Online Desktop is *ProjectProRetail*.
+
+> Later please login your Microsoft account to activate Office.
+
+If you want to activate Office via KMS, you have two choices:
+
+1. Install Office 2019/2021 volume product, you need to select Office 2019/2021 Perpetual Enterprise channel, Visio or Project is the same, select 2019/2021 volume edition.
+2. Install Microsoft 365 Apps for enterprise. For Visio or Project, please select Retail edition, such as Visio Professional 2016 (VisioProRetail).
+
+> No matter what you choose, later we will guide you on how to activate Office.
 
 ## Deploy Office
 
@@ -46,16 +55,23 @@ For better compatibility, 32-bit of Office is suggested.
 
 If you have a valid license, open Office application and login your Microsoft account to activate Office.
 
-Want to use Office for FREE? Please choose one to do:
+Want to activate Office via KMS? Please choose one to do:
 
 <details>
 <summary>Activate Office automatically</summary>
 
 Open command box like that:
 
-![command](https://www.coolhub.top/wp-content/uploads/2021/05/command-box.png)
+![command](https://www.coolhub.top/wp-content/uploads/2021/07/command-box.png)
 
 Input the following commands, press <kbd>Enter</kbd> to process.
+
+Activate Microsoft 365 (includes Visio and Project):
+``` txt
+/osppilbyid MondoVolume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+```
+
+> Why we need to choose MondoVolume license for Microsoft 365? Because Office Mondo 2016 gives us access to all the features of Office, just like 365. So why not choose it and enjoy it?
 
 Activate Office 2021:
 ``` txt
@@ -87,21 +103,19 @@ Activate Project 2019:
 /osppilbyid ProjectPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
 ```
 
-Activate code for Windows 7/8 only:
-``` txt
-/osppilbyid MondoVolume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
-```
-
 </details>
 
 <details>
 <summary>Activate Office manually</summary>
 
-1. Install **Office 2019/2021 Volume** licenses.
+1. Install **Office 2019/2021 Volume** licenses, if you have Microsoft 365 installed, please install Office Mondo 2016 Volume license.
 2. Set KMS host to **kms.loli.beer** and save.
 3. Click **Activate** button.
 
 > You must select a volume license to activate your Office.
+
+> Why we need to choose MondoVolume license for Microsoft 365? Because Office 2016 Mondo gives us access to all the features of Office, just like 365. So why not choose it and enjoy it?
+
 > For more KMS hosts, you can visit [KMS List](https://www.coolhub.top/tech-articles/kms_list.html).
 
 </details>
