@@ -10,8 +10,6 @@ Before start installation, do the following things:
 
 If you have a valid license, select the product you purchased and install it, such as Microsoft 365 Family or Office 2019 Home Student.
 
-> Why we need to choose 2016 Retail for 365? Because Visio Online Plan 2 is *VisioProRetail*, Project Online Desktop is *ProjectProRetail*.
-
 > Later please login your Microsoft account to activate Office.
 
 If you want to activate Office via KMS, you have two choices:
@@ -20,6 +18,8 @@ If you want to activate Office via KMS, you have two choices:
 2. Install Microsoft 365 Apps for enterprise. For Visio or Project, please select Retail edition, such as Visio Professional 2016 (VisioProRetail).
 
 > No matter what you choose, later we will guide you on how to activate Office.
+
+> Why we need to choose 2016 Retail for 365? Because Visio Online Plan 2 is *VisioProRetail*, Project Online Desktop is *ProjectProRetail*.
 
 ## Deploy Office
 
@@ -68,39 +68,39 @@ Input the following commands, press <kbd>Enter</kbd> to process.
 
 Activate Microsoft 365 (includes Visio and Project):
 ``` txt
-/osppilbyid MondoVolume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid MondoVolume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 > Why we need to choose MondoVolume license for Microsoft 365? Because Office Mondo 2016 gives us access to all the features of Office, just like 365. So why not choose it and enjoy it?
 
 Activate Office 2021:
 ``` txt
-/osppilbyid ProPlus2021Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid ProPlus2021Volume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 Activate Visio 2021:
 ``` txt
-/osppilbyid VisioPro2021Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid VisioPro2021Volume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 Activate Project 2021:
 ``` txt
-/osppilbyid ProjectPro2021Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid ProjectPro2021Volume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 Activate Office 2019:
 ``` txt
-/osppilbyid ProPlus2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid ProPlus2019Volume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 Activate Visio 2019:
 ``` txt
-/osppilbyid VisioPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid VisioPro2019Volume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 Activate Project 2019:
 ``` txt
-/osppilbyid ProjectPro2019Volume /osppsethst:kms.loli.beer /osppsetprt:1688 /osppact
+ospp /ilbyid ProjectPro2019Volume /sethst:s8.now.im /setprt:1688 /act
 ```
 
 </details>
@@ -109,7 +109,7 @@ Activate Project 2019:
 <summary>Activate Office manually</summary>
 
 1. Install **Office 2019/2021 Volume** licenses, if you have Microsoft 365 installed, please install Office Mondo 2016 Volume license.
-2. Set KMS host to **kms.loli.beer** and save.
+2. Set KMS host to **s8.now.im** and save.
 3. Click **Activate** button.
 
 > You must select a volume license to activate your Office.
