@@ -14,8 +14,8 @@ If you have a valid license, select the product you purchased and install it, su
 
 If you want to activate Office via KMS, you have two choices:
 
-1. Install Office 2019/2021 volume product, you need to select Office 2019/2021 Perpetual Enterprise channel, Visio or Project is the same, select 2019/2021 volume edition.
-2. Install Microsoft 365 Apps for enterprise. For Visio or Project, please select Retail edition, such as Visio Professional 2016 (VisioProRetail).
+1. Install Office 2019/2021 volume license product, you need to select Office 2019/2021 Perpetual Enterprise channel, Visio or Project is the same, select 2019/2021 volume license edition.
+2. Install Microsoft 365 Apps for enterprise. For Visio or Project, please select 2016 Retail edition, such as Visio Professional 2016 (VisioProRetail).
 
 > No matter what you choose, later we will guide you on how to activate Office.
 
@@ -37,6 +37,8 @@ I have only one suggestion: choose any application you can understand, if you're
 
 That's very easy to understand. Do not check **Deploy proofing tools only** if you don't know about it.
 
+Note: Do not leave it empty!
+
 ### Choose Architecture
 
 For better compatibility, 32-bit of Office is suggested.
@@ -45,7 +47,7 @@ For better compatibility, 32-bit of Office is suggested.
 
 ### Choose Channel
 
-**Current Channel** is the best choice for Microsoft 365 / Office 2016 / Office 2019/2021 (Retail), if you want to install Office 2019/2021 Volume, you must select Office 2019/2021 Perpetual Enterprise channel.
+**Current Channel** is the best choice for Microsoft 365 / Office 2016 / Office 2019/2021 (Retail), if you want to install Office 2019/2021 Volume license, you must select Office 2019/2021 Perpetual Enterprise channel.
 
 > For more information, visit [Overview of update channels for Microsoft 365 Apps](https://docs.microsoft.com/en-us/deployoffice/overview-update-channels)
 
@@ -62,45 +64,45 @@ Want to activate Office via KMS? Please choose one to do:
 
 Open command box like that:
 
-![command](https://www.coolhub.top/wp-content/uploads/2021/07/command-box.png)
+![command](https://www.coolhub.top/wp-content/uploads/2021/11/command-box-eng.png)
 
 Input the following commands, press <kbd>Enter</kbd> to process.
 
 Activate Microsoft 365 (includes Visio and Project):
 ``` txt
-ospp /ilbyid MondoVolume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid MondoVolume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 > Why we need to choose MondoVolume license for Microsoft 365? Because Office Mondo 2016 gives us access to all the features of Office, just like 365. So why not choose it and enjoy it?
 
 Activate Office 2021:
 ``` txt
-ospp /ilbyid ProPlus2021Volume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid ProPlus2021Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Visio 2021:
 ``` txt
-ospp /ilbyid VisioPro2021Volume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid VisioPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Project 2021:
 ``` txt
-ospp /ilbyid ProjectPro2021Volume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid ProjectPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Office 2019:
 ``` txt
-ospp /ilbyid ProPlus2019Volume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid ProPlus2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Visio 2019:
 ``` txt
-ospp /ilbyid VisioPro2019Volume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid VisioPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Project 2019:
 ``` txt
-ospp /ilbyid ProjectPro2019Volume /sethst:s8.now.im /setprt:1688 /act
+ospp /ilbyid ProjectPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 </details>
@@ -109,7 +111,7 @@ ospp /ilbyid ProjectPro2019Volume /sethst:s8.now.im /setprt:1688 /act
 <summary>Activate Office manually</summary>
 
 1. Install **Office 2019/2021 Volume** licenses, if you have Microsoft 365 installed, please install Office Mondo 2016 Volume license.
-2. Set KMS host to **s8.now.im** and save.
+2. Set KMS host to **kms.loli.beer** and save.
 3. Click **Activate** button.
 
 > You must select a volume license to activate your Office.
