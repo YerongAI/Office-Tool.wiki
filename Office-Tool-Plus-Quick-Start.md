@@ -69,40 +69,40 @@ Open command box like that:
 Input the following commands, press <kbd>Enter</kbd> to process.
 
 Activate Microsoft 365 (includes Visio and Project):
-``` txt
-ospp /ilbyid MondoVolume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID MondoVolume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 > Why we need to choose MondoVolume license for Microsoft 365? Because Office Mondo 2016 gives us access to all the features of Office, just like 365. So why not choose it and enjoy it?
 
 Activate Office 2021:
-``` txt
-ospp /ilbyid ProPlus2021Volume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID ProPlus2021Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Visio 2021:
-``` txt
-ospp /ilbyid VisioPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID VisioPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Project 2021:
-``` txt
-ospp /ilbyid ProjectPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID ProjectPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Office 2019:
-``` txt
-ospp /ilbyid ProPlus2019Volume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID ProPlus2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Visio 2019:
-``` txt
-ospp /ilbyid VisioPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID VisioPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 Activate Project 2019:
-``` txt
-ospp /ilbyid ProjectPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
+```batch
+ospp /insLicID ProjectPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 ```
 
 </details>
