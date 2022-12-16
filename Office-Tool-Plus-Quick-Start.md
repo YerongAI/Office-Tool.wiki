@@ -70,39 +70,39 @@ Input the following commands, press <kbd>Enter</kbd> to process.
 
 Activate Microsoft 365 (includes Visio and Project):
 ```batch
-ospp /insLicID MondoVolume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID MondoVolume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 > Why we need to choose MondoVolume license for Microsoft 365? Because Office Mondo 2016 gives us access to all the features of Office, just like 365. So why not choose it and enjoy it?
 
 Activate Office 2021:
 ```batch
-ospp /insLicID ProPlus2021Volume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID ProPlus2021Volume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 Activate Visio 2021:
 ```batch
-ospp /insLicID VisioPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID VisioPro2021Volume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 Activate Project 2021:
 ```batch
-ospp /insLicID ProjectPro2021Volume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID ProjectPro2021Volume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 Activate Office 2019:
 ```batch
-ospp /insLicID ProPlus2019Volume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID ProPlus2019Volume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 Activate Visio 2019:
 ```batch
-ospp /insLicID VisioPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID VisioPro2019Volume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 Activate Project 2019:
 ```batch
-ospp /insLicID ProjectPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
+ospp /insLicID ProjectPro2019Volume /sethst:kms.loli.best /setprt:1688 /act
 ```
 
 </details>
@@ -111,7 +111,7 @@ ospp /insLicID ProjectPro2019Volume /sethst:kms.loli.beer /setprt:1688 /act
 <summary>Activate Office manually</summary>
 
 1. Install **Office 2019/2021 Volume** licenses, if you have Microsoft 365 installed, please install Office Mondo 2016 Volume license.
-2. Set KMS host to **kms.loli.beer** and save.
+2. Set KMS host to **kms.loli.best** and save.
 3. Click **Activate** button.
 
 > You must select a volume license to activate your Office.
